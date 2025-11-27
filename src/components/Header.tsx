@@ -51,10 +51,10 @@ const Header = () => {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2 rtl:space-x-reverse hover-scale">
-            <img 
-              src="/lovable-uploads/c170a071-ef8d-4c9e-977f-d8cd6db0674a.png" 
-              alt="Al-Bar Industries" 
-              className="h-12 w-12 object-contain" 
+            <img
+              src="/uploads/c170a071-ef8d-4c9e-977f-d8cd6db0674a.png"
+              alt="Al-Bar Industries"
+              className="h-12 w-12 object-contain"
             />
             <div className={cn("flex flex-col", )}>
               <span className={cn("text-brand-blue font-semibold text-sm md:text-base leading-tight",

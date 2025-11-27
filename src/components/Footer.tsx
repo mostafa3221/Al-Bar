@@ -44,7 +44,7 @@ const Footer = () => {
           <div className={cn(dir === 'rtl' ? 'text-right' : 'text-left')}>
             <div className="flex items-center gap-3 mb-6">
               <img 
-                src="/lovable-uploads/c170a071-ef8d-4c9e-977f-d8cd6db0674a.png" 
+                src="/uploads/c170a071-ef8d-4c9e-977f-d8cd6db0674a.png" 
                 alt="Al-Bar Industries" 
                 className="h-12 w-12 object-contain" 
               />
